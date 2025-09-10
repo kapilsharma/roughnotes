@@ -1,0 +1,151 @@
+---
+Category:
+  - Technology
+Subject:
+  - JavaScript
+Topic:
+  - MOC
+tags:
+Type:
+  - MOC
+Status:
+  - Working
+---
+Created: 2025-08-26 13:39
+
+# Map of Contents - Java Script
+
+- Language Basics
+	- [[JS In browser]]
+	- [[JS Basics]]
+	- [[JS Data Types]]
+	- JS Data Structure
+		- [[JS Collection]]
+	- [[JS Operators]]
+	- [[JS loops and decision]]
+- Intermediate
+	- [[JS Async|Asynchronous JavaScript]]
+- Advanced
+- ECAM Script new features
+	- JS 2015 (ES6)
+		- let Keyword
+		- const Keyword
+		- Arrow function
+		- `[a,b]` operator | Destructuring assignment
+		- [[JS Operators#Spread operator (...)|Spread (`...` ) Operator]]
+		- [[JS loops and decision#for...of (ES6)|For .. of loop]]
+		- Map Object
+		- Set Object
+		- Classes
+		- [[JS Async#Promises (ES6)|Promises]]
+		- [[JS Data Types#Symbol datatype|Symbol Data type]]
+		- Default Parameter
+		- Function Rest parameters
+		- String.includes()
+		- String.startsWith()
+		- String.endsWith()
+		- Array.entries()
+		- Array.from()
+		- Array.keys()
+		- Array.find()
+		- Array.findIndex()
+		- Math.trunc
+		- Math.sign
+		- Math.cbrt
+		- Math.log2
+		- Math.log10
+		- Number.EPSILON
+		- Number.MIN_SAFE_INTEGER
+		- Number.MAX_SAFE_INTEGER
+		- Number.isInteger()
+		- Number.isSafeInteger()
+		- Object.assign()
+		- RegExp/u
+		- RegExp/y
+		- New Global Methods
+		- JavaScript Modules
+	- ES 2016
+		- Exponentiation Operator (`**`)
+		- Exponentiation Assignment (`**=`)
+		- Array.includes()
+	- ES 2017
+		- String padding
+		- Object entries()
+		- Object values()
+		- [[JS Async#Async/Await (ES2017)|Async/await]]
+		- Trailing Commas in Functions
+		- Object.getOwnPropertyDescriptors
+	- ES 2018
+		- Asynchronous Iteration
+		- Promise Finally
+		- Array Rest Elements
+		- Object Rest Properties
+		- RegExp /s
+		- RegExp \p{}
+		- RegExp (?<=y)x
+		- RegExp (?<!y)x
+		- RegExp `(?<name>...)`
+		- JavaScript Shared Memory
+	- ES 2019
+		- String trimStart()
+		- String trimEnd()
+		- Object.fromEntries
+		- Optional catch binding
+		- Array flat()
+		- Array flatMap()
+		- Revised Array Sort()
+		- Revised JSON.stringify()
+		- Separator symbols allowed in string litterals
+		- Revised Function.toString()
+	- ES 2020
+		- BigInt
+		- String matchAll()
+		- The Nullish Coalescing Operator (??)
+		- The Optional Chaining Operator (?.)
+		- Logical AND Assignment Operator (&&=)
+		- Logical OR Assignment (||=)
+		- Nullish Coalescing Assignment (??=)
+		- Promise.allSettled()
+		 - Dynamic Import
+	 - ES 2021
+		 - Promise.any()
+		 - String replaceAll()
+		 - Numeric Separators (`_`)
+	 - ES 2022
+		 - Array at()
+		 - String at()
+		 - RegExp /d
+		 - Object.hasOwn()
+		 - error.cause
+		 - await import
+		 - Class field declarations
+		 - Private methods and fields
+	 - ES 2023
+		 - Array findLast()
+		 - Array findLastIndex()
+		 - Array toReversed()
+		 - Array toSorted()
+		 - Array toSpliced()
+		 - Array with()
+		 - #! (Shebang)
+	 - ES 2024
+		 - Object.groupBy()
+		 - Map.groupBy()
+		 - String isWellFormed()
+		 - String toWellFormed()
+		 - Promise.withResolvers()
+		 - Atomics.waitAsync
+	 - ES 2025
+		 - RegExp /v Flag()
+		 - RegExp.escape()
+		 - Float16Array
+		 - Math.f16round()
+		 - Promise.try()
+		 - Set union()
+		 - Set intersection()
+		 - Set difference()
+		 - Set symmetricDifference()
+		 - Set isSubsetOf()
+		 - Set isSupersetOf()
+		 - Set isDisjointFrom()
+		 - Import Attributes

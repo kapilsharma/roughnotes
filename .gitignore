@@ -1,0 +1,23 @@
+# Ignore everything by default
+*
+
+#Unignore .gitignore
+!.gitignore
+
+# Unignore the 03 KAPsNote folder so Git can look inside
+!03 KAPsNote/
+
+# Ignore all files and subfolders inside 03 KAPsNote
+03 KAPsNote/*
+
+# Unignore the PowerUser subfolder and its contents
+!03 KAPsNote/PowerUser/
+!03 KAPsNote/PowerUser/*
+
+# Unignore specific files in 03 KAPsNote
+!03 KAPsNote/KAPsBox.md
+
+# Unignore Map of contents
+!06 MOC/
+!06 MOC/*
+!06 MOC/*/*
