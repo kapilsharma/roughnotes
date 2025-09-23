@@ -31,8 +31,9 @@ Created: 2025-08-26 13:39
 		- let Keyword
 		- const Keyword
 		- Arrow function
-		- `[a,b]` operator | Destructuring assignment
-		- [[JS Operators#Spread operator (...)|Spread (`...` ) Operator]]
+		- [[JS Operators#Array destructuring `[ ]`|[ a,b ] operator - Destructuring Array]]
+		- [[JS Operators#Array destructuring `[ ]`|{ a, b } Operator - Destructuring Object]]
+		- [[JS Operators#Spread operator (...)|Spread (...) Operator]]
 		- [[JS loops and decision#for...of (ES6)|For .. of loop]]
 		- Map Object
 		- Set Object
@@ -40,7 +41,7 @@ Created: 2025-08-26 13:39
 		- [[JS Async#Promises (ES6)|Promises]]
 		- [[JS Data Types#Symbol datatype|Symbol Data type]]
 		- Default Parameter
-		- Function Rest parameters
+		- Function Rest (`...`) parameters
 		- String.includes()
 		- String.startsWith()
 		- String.endsWith()
@@ -149,3 +150,11 @@ Created: 2025-08-26 13:39
 		 - Set isSupersetOf()
 		 - Set isDisjointFrom()
 		 - Import Attributes
+- Packages
+	- Core
+		- fs -> 
+		- http -> Launch server, send requests
+		- https -> Launch a SSL server
+		- path
+		- os
+	- Other Popular

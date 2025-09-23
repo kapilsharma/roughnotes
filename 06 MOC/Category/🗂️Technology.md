@@ -15,22 +15,24 @@ Created: 2025-08-14 08:24
 
 - AI
 - Angular
-- AWS
+- [[☁️AWS]]
 - Azure
 - Data Engineering
 - Coalesce
+- [[📙CSS]]
 - Snowflake
 - Electronics
-- Express.js
+- [[📙Express.js]]
 - GCP
 - Git
-- JavaScript
+- [[📙HTML]]
+- [[📙Java Script]]
 - Laravel
 - Linux
 - Math
 - Mobile
 - PHP
-- Python
+- [[📙Python]]
 - [[📙React]]
 - [[📙Symfony]]
 - Talend

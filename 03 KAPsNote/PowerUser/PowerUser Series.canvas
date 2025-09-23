@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"cc09574b501cd8a1","type":"file","file":"2 Life PowerUser/2B Blogs/2B1 PU HomePage.md","x":-282,"y":-109,"width":322,"height":50},
+		{"id":"ffa70274d93644ef","type":"file","file":"2 Life PowerUser/2R Research/2R Research.md","x":352,"y":-362,"width":228,"height":50},
+		{"id":"37bf09fb393191f5","type":"file","file":"2 Life PowerUser/2P Plan/2P Plan.md","x":352,"y":-109,"width":228,"height":50},
+		{"id":"0f01c467b4f08202","type":"file","file":"2 Life PowerUser/2E Execute/2E Execute.md","x":352,"y":160,"width":228,"height":50},
+		{"id":"4e8a7297ce622fed","type":"file","file":"2 Life PowerUser/2T Track/2T Track.md","x":352,"y":600,"width":228,"height":50},
+		{"id":"5b72c4b6c0d38a6d","type":"file","file":"2 Life PowerUser/2D Data Collection/2D Data Collection.md","x":720,"y":-520,"width":328,"height":50},
+		{"id":"89eeebaa96a64036","type":"file","file":"2 Life PowerUser/2G Goals/2G1 What are goals.md","x":720,"y":-1260,"width":375,"height":50},
+		{"id":"153e4798a12f605a","type":"file","file":"2 Life PowerUser/2B Blogs/2B2 Life PowerUser Win Theme.md","x":-920,"y":-387,"width":481,"height":50},
+		{"id":"b55b8af7ff8286f8","type":"file","file":"2 Life PowerUser/2G Goals/2G Goals.md","x":352,"y":-920,"width":228,"height":50},
+		{"id":"9de1c5c925cccd2e","type":"file","file":"2 Life PowerUser/2G Goals/2G2 Why set goals.md","x":720,"y":-1160,"width":375,"height":50},
+		{"id":"ef348ba9e96b1866","type":"file","file":"2 Life PowerUser/2G Goals/2G3 Goals vs System.md","x":720,"y":-1060,"width":375,"height":50}
+	],
+	"edges":[
+		{"id":"4f5897c12fee2054","fromNode":"cc09574b501cd8a1","fromSide":"left","toNode":"153e4798a12f605a","toSide":"right","label":"Understand"},
+		{"id":"0c160ad504fe2823","fromNode":"cc09574b501cd8a1","fromSide":"top","toNode":"b55b8af7ff8286f8","toSide":"left","label":"Step 1"},
+		{"id":"e1c45dccdeb71b20","fromNode":"cc09574b501cd8a1","fromSide":"top","toNode":"ffa70274d93644ef","toSide":"left","label":"Step 2"},
+		{"id":"43aacd62a7f5b490","fromNode":"cc09574b501cd8a1","fromSide":"right","toNode":"37bf09fb393191f5","toSide":"left","label":"Step 3"},
+		{"id":"b48bcf7f7bc8ec81","fromNode":"cc09574b501cd8a1","fromSide":"bottom","toNode":"0f01c467b4f08202","toSide":"left","label":"Step 4"},
+		{"id":"f36bc2bb345e34a6","fromNode":"cc09574b501cd8a1","fromSide":"bottom","toNode":"4e8a7297ce622fed","toSide":"left","label":"Step 5"},
+		{"id":"0157a3afaeba898f","fromNode":"ffa70274d93644ef","fromSide":"top","toNode":"5b72c4b6c0d38a6d","toSide":"left"},
+		{"id":"7ab14bc1f9ed4fc2","fromNode":"b55b8af7ff8286f8","fromSide":"top","toNode":"89eeebaa96a64036","toSide":"left"},
+		{"id":"0c347c2e92608ada","fromNode":"b55b8af7ff8286f8","fromSide":"top","toNode":"9de1c5c925cccd2e","toSide":"left"},
+		{"id":"bbbf6b9ffd20b868","fromNode":"b55b8af7ff8286f8","fromSide":"top","toNode":"ef348ba9e96b1866","toSide":"left"}
+	]
+}

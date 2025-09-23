@@ -12,8 +12,10 @@ Revise: false
 LastRevised:
 nextRevise:
 ---
-{title}Created: 2025-09-11 01:30
+	{title}Created: 2025-09-11 01:30
 
+**Quick links**
+- [[PUApp| PowerUser App]]
 # PowerUser Plan
 
 ## Logs
@@ -29,4 +31,8 @@ To do more on home page:
 ## `Next Steps` section
 Planning following lings in `Next steps` section
 - [[PowerUser Win Theme]]
-- 
+- Define your goals
+- Find out dependencies
+- Complete required research
+- Execution
+- Review

@@ -25,11 +25,13 @@ Created: 2025-08-21 07:30
 	- [[React memo|memo]]
 - [[React Hooks|Hooks]]
 	- [[React useEffect|useEffect and SideEffect]]
+	- [[React useMemo vs useCallback]]
 	- [[React useMemo|useMemo]]
 	- [[React useState|useState]]
 	- [[React useRef|useRef]]
 	- [[React useContext|useContext]]
 	- [[React useImperativeHandle|useImperativeHandle]]
+	- [[React useCallback|useCallback]]
 	- [[React Custom hooks|Custom hooks]]
 - React Dom
 	- [[React createPortal|createPortal]]

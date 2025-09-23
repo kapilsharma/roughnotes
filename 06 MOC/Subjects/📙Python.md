@@ -15,7 +15,7 @@ Status:
 - Language basics
 	- [[Python Basics]]
 	- [[Python Datatypes|Data types]]
-	- [ ] Python Input/Output 📅 2025-08-30
+	- [ ] Python Input/Output 📅 2025-09-27
 	- [[Python Loops and Decision|Loops and decisions]]
 	- [[Python functions|Functions]]
 	- [[Python OOPs|Object Oriented Programming]]
